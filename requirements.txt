@@ -1,2 +1,2 @@
 django>=2.0.11
-django-allauth==0.39.1
+django-allauth==65.14.1
